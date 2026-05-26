@@ -1,0 +1,8 @@
+snapshot:
+  url: https://raw.githubusercontent.com/commercialhaskell/stackage-snapshots/master/lts/24/42.yaml
+
+packages:
+  - .
+
+extra-deps:
+  - h-raylib-5.6.0.0@sha256:7b060989771f324defc700b9b16955c4d0a35b80ed508217afe23444b18565aa,9075
